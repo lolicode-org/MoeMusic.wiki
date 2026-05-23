@@ -21,7 +21,7 @@ The following plugins are officially maintained by us:
 
 ### Community Plugins
 
-Below are exceptional plugins developed by the community:
+Below are awesome plugins developed by the community:
 
 | Plugin Name      | Type | Description                                       | Platform | Bootstrap Options | Author         | Repository & Download                |
 |:-----------------|------|:--------------------------------------------------|----------|:------------------|:---------------|:-------------------------------------|
