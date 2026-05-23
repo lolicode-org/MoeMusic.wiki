@@ -36,7 +36,7 @@ Below are exceptional plugins developed by the community:
 > [!TIP]
 > 如果您开发了插件并希望在此分享，欢迎提交 issue。
 
-### 官方支持插件
+### 官方插件
 
 以下插件由 MoeMusic 官方维护：
 
@@ -46,7 +46,7 @@ Below are exceptional plugins developed by the community:
 | **Plasmo 语音避让** | 集成 | 在其他玩家使用 Plasmo 语音聊天时自动降低 MoeMusic 音量。                      | Minecraft        | 独立 JAR | [GitHub](https://github.com/lolicode-org/moemusic-plasmo-voice-ducking) |
 | **NekoCompat**  | 兼容 | NekoMusic 客户端兼容桥接插件，使 NekoMusic Client 能在 MoeMusic 服务端下使用。 | Minecraft Fabric | 模组     | [GitHub](https://github.com/lolicode-org/MoeMusic-NekoCompat)           |
 
-### 社区优秀插件
+### 社区插件
 
 以下是社区开发者创作的优秀插件：
 
