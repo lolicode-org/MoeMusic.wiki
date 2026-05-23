@@ -1,5 +1,3 @@
-# Plugins / 插件列表
-
 [English](#English) | [简体中文](#简体中文)
 
 ---
