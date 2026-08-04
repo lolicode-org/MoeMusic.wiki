@@ -17,6 +17,8 @@ The following plugins are officially maintained by us:
 |:-----------------------------|:--------------|:--------------------------------------------------------------------------|------------------|:------------------|:------------------------------------------------------------------------|
 | **Netease Cloud Music Lite** | Audio Source  | Adds Netease Cloud Music search and playback support.                     | *                | Standalone JAR    | [GitHub](https://github.com/lolicode-org/MoeMusic-NCM-Lite-Source)      |
 | **BiliBili**  | Audio Source  | Adds BiliBili search and playback support.   | *   | Standalone JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-bilibili-source)   |
+| **SoundCloud**  | Audio Source  | Adds SoundCloud search and playback support.   | *   | Standalone JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-SoundCloud-Source)   |
+| **Bandcamp**  | Audio Source  | Adds Bandcamp playback support.   | *   | Standalone JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-Bandcamp-Source)   |
 | **Plasmo Voice Ducking**     | Integration   | Duck MoeMusic playback while other players are talking with plasmo voice. | Minecraft        | Standalone JAR    | [GitHub](https://github.com/lolicode-org/moemusic-plasmo-voice-ducking) |
 | **NekoCompat**               | Compatibility | NekoMusic Client compatibility bridge for MoeMusic.                       | Minecraft Fabric | Mod               | [GitHub](https://github.com/lolicode-org/MoeMusic-NekoCompat)           |
 
@@ -44,7 +46,9 @@ Below are plugins maintained by third-party developers:
 | 插件名称            | 类型 | 简介                                                         | 适用平台             | 加载方式   | 下载地址                                                                    |
 |:----------------|:---|:-----------------------------------------------------------|:-----------------|:-------|:------------------------------------------------------------------------|
 | **某云轻量版**    | 音源 | 提供某云音乐的搜索和播放支持。                                           | *                | 独立 JAR | [GitHub](https://github.com/lolicode-org/MoeMusic-NCM-Lite-Source)      |
-| **哔哩哔哩**  | Audio Source  | 提供哔哩哔哩的搜索和播放支持。   | *   | 独立 JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-bilibili-source)   |
+| **哔哩哔哩**  | 音源  | 提供哔哩哔哩的搜索和播放支持。   | *   | 独立 JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-bilibili-source)   |
+| **SoundCloud**  | 音源  | 提供 SoundCloud 的搜索和播放支持。   | *   | 独立 JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-SoundCloud-Source)   |
+| **Bandcamp**  | 音源  | 提供 Bandcamp 的播放支持。   | *   | 独立 JAR   | [GitHub](https://github.com/lolicode-org/MoeMusic-Bandcamp-Source)   |
 | **Plasmo 语音避让** | 集成 | 在其他玩家使用 Plasmo 语音聊天时自动降低 MoeMusic 音量。                      | Minecraft        | 独立 JAR | [GitHub](https://github.com/lolicode-org/moemusic-plasmo-voice-ducking) |
 | **NekoCompat**  | 兼容 | NekoMusic 客户端兼容桥接插件，使 NekoMusic Client 能在 MoeMusic 服务端下使用。 | Minecraft Fabric | 模组     | [GitHub](https://github.com/lolicode-org/MoeMusic-NekoCompat)           |
 
